@@ -1,0 +1,36 @@
+name: astrbot_plugin_ops_toolkit
+display_name: 运维工具包
+short_desc: 综合运维工具集：网站信息查询、网页抓取、API测试、端口扫描、DNS查询、SSL证书检查、Ping/Tcping、服务器状态监控
+desc: 综合运维工具集，提供网站信息查询、网页内容抓取、网站/API测试、端口扫描、DNS查询、SSL证书检查、Ping/Tcping、服务器状态监控等多种运维功能。所有功能均可作为LLM工具自动调用，也可通过命令手动使用。
+help: |
+  🌐 网站相关:
+    /site <url>      - 查询网站信息（DNS/HTTP头/SSL证书等）
+    /fetch <url>     - 抓取网页文本内容
+    /curl <url> [method] [body] - HTTP请求测试API
+
+  📡 网络诊断:
+    /ping <host>     - Ping测试网络连通性
+    /tcping <host> <port> - TCP端口连通性测试
+    /portscan <host> - 扫描常见端口
+    /dns <domain>    - DNS解析查询
+    /ssl <domain>    - SSL证书检查
+
+  🖥 服务器:
+    /ip [ip]         - 查询IP信息
+    /server          - 服务器状态监控
+    /whois <domain>  - Whois查询
+
+  📖 帮助:
+    /ophelp          - 显示帮助信息
+
+  🤖 AI自动调用: 配置后LLM可自动调用网站信息查询、网页抓取、API测试、DNS查询等工具
+version: v1.0.0
+author: AstrBot Ops
+repo: https://github.com/astrbot/astrbot_plugin_ops_toolkit
+astrbot_version: ">=4.16"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - lark
+  - weixin_oc

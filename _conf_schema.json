@@ -1,0 +1,16 @@
+{
+  "timeout": {
+    "description": "HTTP请求超时时间（秒）",
+    "type": "int",
+    "hint": "抓取网页、调用API等HTTP请求的超时时间",
+    "default": 30
+  },
+  "fetch_max_length": {
+    "description": "网页抓取最大字符数",
+    "type": "int",
+    "hint": "/fetch 命令返回内容的最大长度",
+    "default": 3000,
+    "minimum": 500,
+    "maximum": 10000
+  }
+}

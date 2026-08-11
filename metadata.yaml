@@ -26,7 +26,7 @@ help: |
   🤖 AI自动调用: 配置后LLM可自动调用网站信息查询、网页抓取、API测试、DNS查询等工具
 version: v1.0.0
 author: AstrBot Ops
-repo: https://github.com/astrbot/astrbot_plugin_ops_toolkit
+repo: https://github.com/lcrworld-jtl/astrbot_plugin_ops_toolkit
 astrbot_version: ">=4.16"
 support_platforms:
   - aiocqhttp
